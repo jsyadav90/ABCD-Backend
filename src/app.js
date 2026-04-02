@@ -26,24 +26,9 @@ const app = express();
 /* ===============================
    Global Middlewares
 ================================ */
-const rawCors = process.env.CORS_ORIGIN || 'http://localhost:5173';
-const allowedOrigins = rawCors === '*' ? ['*'] : rawCors.split(',').map(o => o.trim());
-const allowAll = allowedOrigins.includes('*');
-const isDev = process.env.NODE_ENV !== 'production';
 app.use(cors({
-  origin: (origin, callback) => {
-    if (allowAll || !origin) return callback(null, true);
-    if (allowedOrigins.includes(origin)) return callback(null, true);
-    if (isDev && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) {
-      return callback(null, true);
-    }
-    return callback(null, false);
-  },
-  credentials: !allowAll, // Do not allow credentials when wildcard
-  optionsSuccessStatus: 200,
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization', 'x-csrf-token'],
-  maxAge: 3600
+  origin: "https://abcd-erp-alpha.vercel.app",
+  credentials: true
 }));
 
 app.use(express.json({ limit: "16kb" }));
