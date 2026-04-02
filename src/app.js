@@ -27,7 +27,7 @@ const app = express();
    Global Middlewares
 ================================ */
 app.use(cors({
-  origin: "https://abcd-erp-alpha.vercel.app",
+  origin: "https://abcd-frontend-six.vercel.app",
   credentials: true
 }));
 

@@ -25,13 +25,11 @@ connectDB()
     app.listen(PORT, () => {
       console.log(`[rocket] Server started successfully`);
       console.log(`
-        â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
-        â•‘     ABCD2 Backend Server Running       â•‘
-        â• â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•£
-        â•‘ Environment: ${envConfig.nodeEnv.padEnd(25)} â•‘
-        â•‘ Port: ${PORT.toString().padEnd(31)}  â•‘
-        â•‘ API: http://localhost:${PORT}/api         â•‘
-        â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+        
+           ABCD2 Backend Server Running  
+         Environment: ${envConfig.nodeEnv.padEnd(25)} 
+         Port: ${PORT.toString().padEnd(31)}  
+         API: http://localhost:${PORT}/api         
       `);
     });
   })
